@@ -1,0 +1,1 @@
+SELECT SObjectType, Field, PermissionsRead, PermissionsEdit FROM FieldPermissions WHERE SObjectType in ('SBQQ__QuoteLine__c','SBQQ__Quote__c') and parentid in (select id from permissionset where PermissionSet.Profile.Name = 'System Administrator') 
